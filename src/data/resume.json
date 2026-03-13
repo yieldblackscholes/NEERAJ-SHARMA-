@@ -1,0 +1,146 @@
+{
+  "basics": {
+    "name": "Neeraj SHarma",
+    "avatarUrl": "https://i.postimg.cc/tZZnwhFB/Neeraj-photo.jpg",
+    "title": "MSc Investment & Finance at Queen Mary University of London | Econometrics & Portfolio Analysis in R | Learning Python | Building an AI wrapper search engine prototype",
+    "summary": "My journey began in commerce during high school, where I was first introduced to economics and finance. That early exposure sparked my interest in understanding markets and business dynamics. During my BBA, I built a foundation in management and finance-related subjects. As part of my academic requirements, I completed an internship at Toyota Motor Corporation, gaining exposure to a corporate environment. Later, during my undergraduate studies, I worked for a few months as a Junior Recruiter Consultant at Civic Minds Inc., where I developed experience in client communication and professional operations. In May 2021, I co-founded FENFY Media, a financial news platform designed to simplify complex financial concepts for the general public. From May 2021 to May 2022, I led a team of six, overseeing daily operations, strategic planning, and content development. The initiative focused on making financial knowledge more accessible and understandable. My interest in finance deepened during the COVID period, when I was introduced to stock markets and investment concepts. This strengthened my decision to pursue advanced studies in the field. I am currently completing my MSc in Investment and Finance at Queen Mary University of London, studying asset pricing, portfolio construction, econometrics (with R), valuation, derivatives, machine learning for finance, fintech, and mergers & acquisitions. Alongside my studies, I am developing an early-stage AI prototype called Perpetuity AI, built in Python as a learning-driven project focused on multi-source information analysis. It is currently in the experimental phase and continues to evolve as I build skills in finance, data, and machine learning. I am passionate about integrating finance, technology, and analytical thinking to create practical and research-oriented solutions.",
+    "location": "London, England, United Kingdom",
+    "email": "incredibles2029@gmail.com",
+    "phone": "07887166555 (Mobile)",
+    "links": [
+      { "network": "LinkedIn", "url": "www.linkedin.com/in/neeraj-sharma-864aa91ba" },
+      { "network": "Portfolio", "url": "github.com/realNeerajSharma" }
+    ]
+  },
+  "experience": [
+    {
+      "company": "Substack",
+      "role": "Newsletter Editor",
+      "dates": "January 2023 - Present (3 years 3 months)",
+      "location": "",
+      "bullets": [
+        "I am a writer and blogger with a passion for exploring and analyzing diverse topics such as politics, the economy, science, philosophy, and the Constitution.",
+        "My work focuses on providing insightful perspectives, fostering informed discussions, and engaging with complex ideas.",
+        "Through my writing, I aim to educate, challenge conventional thinking, and contribute meaningfully to public discourse across these fields."
+      ]
+    },
+    {
+      "company": "CivicMinds, Inc",
+      "role": "US Recruiter",
+      "dates": "March 2023 - June 2023 (4 months)",
+      "location": "",
+      "bullets": [
+        "In this role, I played a crucial part in the recruitment process by analyzing client job requirements and effectively sourcing qualified candidates through various job portals, including LinkedIn.",
+        "My responsibilities included conducting initial phone screenings, coordinating and leading interviews, and managing the recruitment cycle for both permanent and consulting positions.",
+        "My efforts were instrumental in addressing staffing needs and ensuring the successful placement of candidates."
+      ]
+    },
+    {
+      "company": "Toyota Motor Corporation",
+      "role": "Sales Intern",
+      "dates": "May 2022 - July 2022 (3 months)",
+      "location": "",
+      "bullets": [
+        "During my internship, I significantly contributed to increasing sales and profitability by building and maintaining strong customer relationships.",
+        "I focused on promoting repeat purchases and enhancing brand loyalty through personalized customer interactions and effective follow-up strategies.",
+        "My role involved assisting in sales strategies and implementing initiatives to boost overall sales performance and customer satisfaction."
+      ]
+    },
+    {
+      "company": "FenFy Media",
+      "role": "Co-Founder",
+      "dates": "May 2021 - May 2022 (1 year 1 month)",
+      "location": "",
+      "bullets": [
+        "Co-founded Fenfy Media and led a dynamic team of 6 in managing daily operations.",
+        "Oversaw strategic planning, team coordination, and project execution, driving the growth and success of the venture."
+      ]
+    }
+  ],
+  "achievements": [
+    {
+      "title": "Led Team of 6",
+      "context": "Managed daily operations and strategic planning at FenFy Media."
+    },
+    {
+      "title": "Increased Sales & Profitability",
+      "context": "Contributed significantly during Toyota Motor Corporation internship."
+    }
+  ],
+  "projects": [
+    {
+      "title": "Perpetuity AI",
+      "stack": ["Python", "Machine Learning", "Data Analysis"],
+      "bullets": [
+        "Developing an early-stage AI prototype built in Python as a learning-driven project.",
+        "Focused on multi-source information analysis.",
+        "Currently in the experimental phase and continues to evolve as I build skills in finance, data, and machine learning."
+      ],
+      "links": [],
+      "images": [
+        "https://i.postimg.cc/k66RzxWL/photo-2026-03-13-00-56-54.jpg",
+        "https://i.postimg.cc/WFFqCM0C/photo-2026-03-13-00-56-59.jpg",
+        "https://i.postimg.cc/Pppv9m1c/photo-2026-03-13-00-57-04.jpg",
+        "https://i.postimg.cc/G88TVkvS/photo-2026-03-13-00-57-08.jpg"
+      ]
+    },
+    {
+      "title": "FenFy Media",
+      "stack": ["Strategic Planning", "Content Development", "Team Leadership"],
+      "bullets": [
+        "Co-founded a financial news platform designed to simplify complex financial concepts for the general public.",
+        "Led a team of six, overseeing daily operations, strategic planning, and content development.",
+        "Focused on making financial knowledge more accessible and understandable."
+      ],
+      "links": [],
+      "images": [
+        "https://i.postimg.cc/Mcrj9sfP/fm-logo.jpg",
+        "https://i.postimg.cc/gXXLQv3t/f1.jpg",
+        "https://i.postimg.cc/477HqzpL/f2.jpg",
+        "https://i.postimg.cc/ZBBv2r6f/f3.jpg",
+        "https://i.postimg.cc/S22Y3WcD/f4.jpg",
+        "https://i.postimg.cc/G88TVkvK/f5.jpg",
+        "https://i.postimg.cc/gXXLQv3K/f6.jpg",
+        "https://i.postimg.cc/DJJ4Hq1P/f7.jpg",
+        "https://i.postimg.cc/4KFhW8HF/f9.jpg",
+        "https://i.postimg.cc/kVhtTjRH/f10.jpg",
+        "https://i.postimg.cc/XZDys2Bz/fe.jpg",
+        "https://i.postimg.cc/hJ372CQZ/fff.jpg",
+        "https://i.postimg.cc/bDDSWQ1L/linkedin-post.jpg"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Top Skills",
+      "items": ["Valuation", "Mergers & Acquisitions (M&A)", "Financial Modeling"]
+    },
+    {
+      "group": "Technical",
+      "items": ["Python", "R", "Econometrics", "Portfolio Analysis", "Machine Learning for Finance", "Fintech"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Queen Mary University of London",
+      "degree": "MSc FT Investment and Finance, Finance",
+      "dates": "September 2025 - September 2026",
+      "logoUrl": "https://i.postimg.cc/G88TVkvZ/qmul.jpg"
+    },
+    {
+      "institution": "Lovely Professional University",
+      "degree": "Bachelor of Business Administration - BBA, Business Administration and Management, General",
+      "dates": "July 2020 - May 2023",
+      "logoUrl": "https://i.postimg.cc/xfjsKpD4/images.jpg"
+    }
+  ],
+  "certifications": [
+    "Creating a Business Plan",
+    "Brad Feld on Validating Your Startup Idea",
+    "Google Digital Garage",
+    "20 Habits of Executive Leadership",
+    "Mergers And Acquisition"
+  ],
+  "awards": [],
+  "extra": []
+}
